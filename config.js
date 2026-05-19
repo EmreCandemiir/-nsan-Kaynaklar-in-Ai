@@ -1,0 +1,1 @@
+export const API_URL = "http://192.168.1.187:8000"; // kendi IP'n
